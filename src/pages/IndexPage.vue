@@ -49,6 +49,7 @@
 
 <script setup>
 import { ref } from 'vue'
-
+//add details
+const data = "" 
 const text = ref('')
 </script>
