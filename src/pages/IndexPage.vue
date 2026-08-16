@@ -41,7 +41,7 @@
           <q-icon name="favorite" />
         </template>
 
-        <template v-slot:hint> Field hint </template>
+        <template v-slot:hint> Halo HotFix </template>
       </q-input>
     </div>
   </div>
